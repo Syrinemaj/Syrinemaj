@@ -1,10 +1,10 @@
 # Hi, I'm Syrine Majdoub
 
-**AI & full-stack engineer. I build reliable AI systems for business processes.**
+**AI & full-stack engineer. **
 
-Computer engineering graduate from ESPRIT, Tunisia (2026, highest honours), with three internships at Sopra HR Software in web, mobile and AI. I also teach and train educators, so I enjoy explaining technology in plain language.
+Computer engineering graduate from ESPRIT, Tunisia (2026), with three internships at Sopra HR Software in web, mobile and AI. I also teach and train educators, so I enjoy explaining technology in plain language.
 
-Open to AI engineering, full-stack and technology consulting roles, in Tunisia or Türkiye.
+Open to AI engineering, full-stack and technology consulting roles.
 
 ## Projects
 
